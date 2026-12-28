@@ -1,0 +1,55 @@
+name: Synchroniseer Website en publiceer Professional
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: professional-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout Professional
+        uses: actions/checkout@v4
+      - name: Synchroniseer en controleer Website
+        id: sync
+        shell: bash
+        run: |
+          python3 .github/scripts/sync.py
+          git add -A
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Configureer GitHub Pages
+        if: steps.sync.outputs.changed == 'true' || github.event_name != 'schedule'
+        uses: actions/configure-pages@v5
+      - name: Upload statische website
+        if: steps.sync.outputs.changed == 'true' || github.event_name != 'schedule'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/professional-site
+      - name: Publiceer Professional
+        id: deployment
+        if: steps.sync.outputs.changed == 'true' || github.event_name != 'schedule'
+        uses: actions/deploy-pages@v4
+      - name: Bewaar gesynchroniseerde bestanden na succesvolle publicatie
+        if: steps.sync.outputs.changed == 'true'
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Synchroniseer Website"
+          git push origin HEAD:main

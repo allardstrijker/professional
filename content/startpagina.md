@@ -1,0 +1,56 @@
+<div class="image-text">
+
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/website/blob/main/content/startpagina.md" aria-label="Bewerk AI en toetsing in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/home.webp" alt="Allard Strijker"></a></figure>
+
+<div class="image-text-body">
+
+<span id="h.wxgctqi6bbf6"></span>
+
+**Allard Strijker, onderwijskundig adviseur AI en toetsing bij Saxion.**
+
+<span id="h.midqlsu62r6z"></span>
+
+## [AI en toetsing](<https://allardstrijker.github.io/toetsingai/>) {#ai-en-toetsing}
+
+Ik werk sinds 2021 bij[Saxion](<https://www.saxion.nl/>) en houd me daar bezig met [kunstmatige intelligentie (AI)](<https://allardstrijker.github.io/DGAI2026/>),[digitale geletterdheid](<https://dg.allardstrijker.nl/>), toetsing en curriculumontwikkeling. Mijn werk richt zich op *advisering*, *onderzoek*, *docentprofessionalisering* en *beleidsvorming*. Binnen het thema[toetsing ligt de nadruk op het gebruik van AI](<https://allardstrijker.github.io/toetsingai/>), de formatieve en summatieve functie van toetsen, en hoe deze zo ontwikkelingsgericht en geïntegreerd mogelijk ingezet kunnen worden.
+
+</div>
+
+</div>
+
+<span id="h.sq3koijv02a6"></span>
+
+## Ontwikkelingsgericht en geïntegreerd toetsen {#ontwikkelingsgericht-en-geintegreerd-toetsen}
+
+Ontwikkelingsgericht toetsen draait om het geven van gerichte feedback aan studenten op basis van leerresultaten, zodat zij verder kunnen in hun leerproces. Tegelijkertijd bieden deze resultaten docenten waardevolle inzichten in hoe zij hun onderwijs kunnen verbeteren.<br> Bij geïntegreerd toetsen worden kennis en vaardigheden samengebracht in beroepsproducten die onderdeel zijn van de beoordeling. Het gaat daarbij niet alleen om vakspecifieke kennis, maar ook om [generieke vaardigheden](<https://allardstrijker.github.io/21ev/>) zoals digitale geletterdheid, probleemoplossend vermogen, creativiteit en samenwerken.
+
+<span id="h.asvjhxbgf5y6"></span>
+
+## Achtergrond en expertise {#achtergrond-en-expertise}
+
+Voor mijn werk bij Saxion was ik werkzaam bij[SLO](<https://www.slo.nl/>), waar ik onderzoek deed naar innovatieve ICT- en mediatoepassingen in het onderwijs. Sinds 2017 richtte ik me daar op het curriculum voor [digitale geletterdheid](<https://www.slo.nl/sectoren/havo-vwo/digitale-geletterdheid-havo-vwo/digitale-geletterdheid-vo/digitale-geletterdheid/vier-drie-domeinen/>), waaronder:
+
+- [Computational thinking](<https://allardstrijker.github.io/21ev/computational-thinking.html>)
+- [Informatievaardigheden](<https://allardstrijker.github.io/21ev/informatievaardigheden.html>)
+- [ICT-basisvaardigheden](<https://allardstrijker.github.io/21ev/ict-basisvaardigheden.html>)
+- [Mediawijsheid](<https://allardstrijker.github.io/21ev/mediawijsheid.html>)
+
+Daarnaast werkte ik aan de ontwikkeling van leerlijnen en leermiddelen, het arrangeren en vindbaar maken van onderwijsmateriaal, het opzetten van standaarden, kernprogramma’s, vocabulaires,[linked data](<https://opendata.slo.nl/>), hergebruik, adaptieve leeromgevingen en leerplanontwikkeling.
+
+<span id="h.bei10860zhm1"></span>
+
+## Digitale leer- en werkomgevingen {#digitale-leer-en-werkomgevingen}
+
+De afgelopen jaren hield ik me als onderwijskundig ontwerper bezig met het ontwerp en de ontwikkeling van digitale, persoonlijke leer- en werkomgevingen op basis van Microsoft SharePoint. Hierbij lag de nadruk op de ondersteuning van verschillende onderwijsvormen en bijbehorende functionaliteiten. Belangrijke aandachtspunten waren het zoeken, vinden en hergebruiken van leermiddelen.<br> Mijn expertise ligt hierbij onder meer op het gebied van interoperabiliteit, hergebruik van leermiddelen, onderwijstechnologische standaarden, kennismanagement, portals en personalisering van leeromgevingen.
+
+<span id="h.38yzvaa4ejj8"></span>
+
+## Promotie en eerdere projecten {#promotie-en-eerdere-projecten}
+
+In 2004 promoveerde ik op het onderwerp[*“Hergebruik van leerobjecten in context: menselijke en technische aspecten”*](<https://research.utwente.nl/en/publications/reuse-of-learning-objects-in-context-technical-and-human-aspects>). Hierin onderzocht ik hoe standaarden kunnen worden toegepast om leerobjecten uit te wisselen tussen verschillende leeromgevingen.<br> Na mijn promotie was ik als universitair docent betrokken bij onderwijsontwikkeling, studentbegeleiding en projecten op het snijvlak van ICT en leren.
+
+<span id="h.ojgfy6p730g9"></span>
+
+## Opleiding en begin carrière {#opleiding-en-begin-carriere}
+
+Ik studeerde in 1997 af aan de[Universiteit Twente](<https://www.utwente.nl/>) bij de faculteit Toegepaste Onderwijskunde. Na mijn afstuderen werkte ik daar aan het ontwerp en de ontwikkeling van de elektronische leeromgeving[TeleTOP®](<https://www.slideshare.net/slideshow/strijker-a-2001-teletop-and-reuse/1071797>), die breed werd ingezet in het hoger onderwijs, het voortgezet onderwijs en het bedrijfsleven (waaronder Shell). TeleTOP vormde later de basis voor de leeromgeving[Its Learning](<https://www.itslearning.com/>).
