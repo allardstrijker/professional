@@ -134,7 +134,7 @@ Strijker, A. (2011-10-27). [Building a semantic vocabulary for educational repos
 
 Strijker, A. &amp; Corbalan, G. (2011). [Zoeken en arrangeren met leerlijnen](<http://www.slo.nl/downloads/2011/zoeken-en-arrangeren-met-leerlijnen.pdf/download>). SLO, Enschede.
 
-Strijker, A. (2011-05-18). [Curriculum alignment and consistency -](<https://sites.google.com/a/allardstrijker.nl/professional/goog_605181382>)[Building curriculum based vocabularies and learning trajectories](<http://www.slideshare.net/allardstrijker/strijker-a-2011-0518-curriculum-alignment-and-consistency>). Presentatie op [Edrene](<http://edrene.org/>) 6th strategic seminar, Den Haag.
+Strijker, A. (2011-05-18). [Curriculum alignment and consistency -](<https://sites.google.com/a/allardstrijker.nl/professional/goog_605181382>) [Building curriculum based vocabularies and learning trajectories](<http://www.slideshare.net/allardstrijker/strijker-a-2011-0518-curriculum-alignment-and-consistency>). Presentatie op [Edrene](<http://edrene.org/>) 6th strategic seminar, Den Haag.
 
 Strijker, A. &amp; Corbalan, G. (2011-06-08). [Verkennend onderzoek naar het arrangeren met leerlijnen](<https://www.slideshare.net/slideshow/strijker-a-2011-0608-verkennend-onderzoek-naar-het-arrangeren-met-leerlijnen-ord-8251170/8251170>). Presentatie op de Onderwijs Research Dagen 2011, Maastricht.
 

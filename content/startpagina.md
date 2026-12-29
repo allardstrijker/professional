@@ -12,7 +12,7 @@
 
 ## [AI en toetsing](<https://allardstrijker.github.io/toetsingai/>) {#ai-en-toetsing}
 
-Ik werk sinds 2021 bij[Saxion](<https://www.saxion.nl/>) en houd me daar bezig met [kunstmatige intelligentie (AI)](<https://allardstrijker.github.io/DGAI2026/>),[digitale geletterdheid](<https://dg.allardstrijker.nl/>), toetsing en curriculumontwikkeling. Mijn werk richt zich op *advisering*, *onderzoek*, *docentprofessionalisering* en *beleidsvorming*. Binnen het thema[toetsing ligt de nadruk op het gebruik van AI](<https://allardstrijker.github.io/toetsingai/>), de formatieve en summatieve functie van toetsen, en hoe deze zo ontwikkelingsgericht en geïntegreerd mogelijk ingezet kunnen worden.
+Ik werk sinds 2021 bij [Saxion](<https://www.saxion.nl/>) en houd me daar bezig met [kunstmatige intelligentie (AI)](<https://allardstrijker.github.io/DGAI2026/>), [digitale geletterdheid](<https://dg.allardstrijker.nl/>), toetsing en curriculumontwikkeling. Mijn werk richt zich op *advisering*, *onderzoek*, *docentprofessionalisering* en *beleidsvorming*. Binnen het thema [toetsing ligt de nadruk op het gebruik van AI](<https://allardstrijker.github.io/toetsingai/>), de formatieve en summatieve functie van toetsen, en hoe deze zo ontwikkelingsgericht en geïntegreerd mogelijk ingezet kunnen worden.
 
 </div>
 
@@ -28,14 +28,14 @@ Ontwikkelingsgericht toetsen draait om het geven van gerichte feedback aan stude
 
 ## Achtergrond en expertise {#achtergrond-en-expertise}
 
-Voor mijn werk bij Saxion was ik werkzaam bij[SLO](<https://www.slo.nl/>), waar ik onderzoek deed naar innovatieve ICT- en mediatoepassingen in het onderwijs. Sinds 2017 richtte ik me daar op het curriculum voor [digitale geletterdheid](<https://www.slo.nl/sectoren/havo-vwo/digitale-geletterdheid-havo-vwo/digitale-geletterdheid-vo/digitale-geletterdheid/vier-drie-domeinen/>), waaronder:
+Voor mijn werk bij Saxion was ik werkzaam bij [SLO](<https://www.slo.nl/>), waar ik onderzoek deed naar innovatieve ICT- en mediatoepassingen in het onderwijs. Sinds 2017 richtte ik me daar op het curriculum voor [digitale geletterdheid](<https://www.slo.nl/sectoren/havo-vwo/digitale-geletterdheid-havo-vwo/digitale-geletterdheid-vo/digitale-geletterdheid/vier-drie-domeinen/>), waaronder:
 
 - [Computational thinking](<https://allardstrijker.github.io/21ev/computational-thinking.html>)
 - [Informatievaardigheden](<https://allardstrijker.github.io/21ev/informatievaardigheden.html>)
 - [ICT-basisvaardigheden](<https://allardstrijker.github.io/21ev/ict-basisvaardigheden.html>)
 - [Mediawijsheid](<https://allardstrijker.github.io/21ev/mediawijsheid.html>)
 
-Daarnaast werkte ik aan de ontwikkeling van leerlijnen en leermiddelen, het arrangeren en vindbaar maken van onderwijsmateriaal, het opzetten van standaarden, kernprogramma’s, vocabulaires,[linked data](<https://opendata.slo.nl/>), hergebruik, adaptieve leeromgevingen en leerplanontwikkeling.
+Daarnaast werkte ik aan de ontwikkeling van leerlijnen en leermiddelen, het arrangeren en vindbaar maken van onderwijsmateriaal, het opzetten van standaarden, kernprogramma’s, vocabulaires, [linked data](<https://opendata.slo.nl/>), hergebruik, adaptieve leeromgevingen en leerplanontwikkeling.
 
 <span id="h.bei10860zhm1"></span>
 
@@ -47,10 +47,10 @@ De afgelopen jaren hield ik me als onderwijskundig ontwerper bezig met het ontwe
 
 ## Promotie en eerdere projecten {#promotie-en-eerdere-projecten}
 
-In 2004 promoveerde ik op het onderwerp[*“Hergebruik van leerobjecten in context: menselijke en technische aspecten”*](<https://research.utwente.nl/en/publications/reuse-of-learning-objects-in-context-technical-and-human-aspects>). Hierin onderzocht ik hoe standaarden kunnen worden toegepast om leerobjecten uit te wisselen tussen verschillende leeromgevingen.<br> Na mijn promotie was ik als universitair docent betrokken bij onderwijsontwikkeling, studentbegeleiding en projecten op het snijvlak van ICT en leren.
+In 2004 promoveerde ik op het onderwerp [*“Hergebruik van leerobjecten in context: menselijke en technische aspecten”*](<https://research.utwente.nl/en/publications/reuse-of-learning-objects-in-context-technical-and-human-aspects>). Hierin onderzocht ik hoe standaarden kunnen worden toegepast om leerobjecten uit te wisselen tussen verschillende leeromgevingen.<br> Na mijn promotie was ik als universitair docent betrokken bij onderwijsontwikkeling, studentbegeleiding en projecten op het snijvlak van ICT en leren.
 
 <span id="h.ojgfy6p730g9"></span>
 
 ## Opleiding en begin carrière {#opleiding-en-begin-carriere}
 
-Ik studeerde in 1997 af aan de[Universiteit Twente](<https://www.utwente.nl/>) bij de faculteit Toegepaste Onderwijskunde. Na mijn afstuderen werkte ik daar aan het ontwerp en de ontwikkeling van de elektronische leeromgeving[TeleTOP®](<https://www.slideshare.net/slideshow/strijker-a-2001-teletop-and-reuse/1071797>), die breed werd ingezet in het hoger onderwijs, het voortgezet onderwijs en het bedrijfsleven (waaronder Shell). TeleTOP vormde later de basis voor de leeromgeving[Its Learning](<https://www.itslearning.com/>).
+Ik studeerde in 1997 af aan de [Universiteit Twente](<https://www.utwente.nl/>) bij de faculteit Toegepaste Onderwijskunde. Na mijn afstuderen werkte ik daar aan het ontwerp en de ontwikkeling van de elektronische leeromgeving [TeleTOP®](<https://www.slideshare.net/slideshow/strijker-a-2001-teletop-and-reuse/1071797>), die breed werd ingezet in het hoger onderwijs, het voortgezet onderwijs en het bedrijfsleven (waaronder Shell). TeleTOP vormde later de basis voor de leeromgeving [Its Learning](<https://www.itslearning.com/>).
